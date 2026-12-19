@@ -1,0 +1,20 @@
+# 本机运行数据与凭据（由 scripts\deploy-all.ps1 在本机生成，不纳入版本库）
+runtime/
+app/backend/.env
+app/backend/.venv/
+app/frontend/node_modules/
+app/frontend/dist/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db
+
+# 备份文件
+*.sql
+*.dump

@@ -1,0 +1,1865 @@
+{
+  "accountRows": [
+    {
+      "username": "user",
+      "name": "陈砚",
+      "phone": "13800000001",
+      "email": "chenyan@example.edu.cn",
+      "organization": "华中智造大学 · 智能制造学院",
+      "role": "user",
+      "verified": true
+    },
+    {
+      "username": "consultant",
+      "name": "林岚",
+      "phone": "13800000002",
+      "email": "linlan@example.com",
+      "organization": "岚图项目咨询有限公司",
+      "role": "consultant",
+      "verified": true
+    },
+    {
+      "username": "admin",
+      "name": "周衡",
+      "phone": "13800000003",
+      "email": "admin@example.com",
+      "organization": "校企服务平台运营中心",
+      "role": "admin",
+      "verified": true
+    },
+    {
+      "username": "user2",
+      "name": "许清禾",
+      "phone": "13800000006",
+      "email": "xu@example.com",
+      "organization": "蓝湾智能装备有限公司",
+      "role": "user",
+      "verified": true
+    },
+    {
+      "username": "user3",
+      "name": "唐屿",
+      "phone": "13800000007",
+      "email": "tang@example.edu.cn",
+      "organization": "江城理工大学 · 科研处",
+      "role": "user",
+      "verified": false
+    },
+    {
+      "username": "consultant2",
+      "name": "顾言",
+      "phone": "13800000008",
+      "email": "guyan@example.com",
+      "organization": "独立咨询师",
+      "role": "consultant",
+      "verified": false
+    },
+    {
+      "username": "user4",
+      "name": "罗静",
+      "phone": "13800000009",
+      "email": "luojing@example.com",
+      "organization": "云洲新材料有限公司",
+      "role": "user",
+      "status": "disabled",
+      "verified": true
+    }
+  ],
+  "profileRows": [
+    {
+      "userId": "@u:user",
+      "completeness": 100,
+      "title": "副教授 / 智能制造团队负责人",
+      "domains": "智能制造,工业人工智能,数字孪生,数据要素",
+      "skills": "机器视觉,工业软件开发,多源传感融合,项目管理,工业数据治理",
+      "qualifications": "高新技术企业培育入库,ISO9001,省级科研平台",
+      "projectPreferences": "技术攻关,招投标,其他项目",
+      "bio": "长期开展智能工厂与工业 AI 研究，具备产学研联合申报和工程化落地经验。",
+      "consultantAuthorized": true,
+      "recommendationAuthorized": true
+    },
+    {
+      "userId": "@u:user2",
+      "completeness": 88,
+      "title": "研发总监",
+      "domains": "工业软件,智能装备,边缘计算",
+      "skills": "边缘计算,机器视觉,系统集成",
+      "qualifications": "高新技术企业,ISO27001",
+      "projectPreferences": "招投标,技术攻关",
+      "bio": "负责企业研发、知识产权与智能装备交付管理。"
+    },
+    {
+      "userId": "@u:user3",
+      "completeness": 42,
+      "title": "科研助理",
+      "domains": "新材料",
+      "skills": "文献研究",
+      "qualifications": "",
+      "projectPreferences": "其他项目",
+      "bio": "负责科研资料整理与联合体协调。"
+    },
+    {
+      "userId": "@u:user4",
+      "completeness": 55,
+      "title": "材料研发工程师",
+      "domains": "新材料,绿色低碳",
+      "skills": "材料测试",
+      "qualifications": "ISO9001",
+      "projectPreferences": "技术攻关",
+      "bio": "该账号用于演示禁用状态。"
+    }
+  ],
+  "consultantRows": [
+    {
+      "accountId": "@u:consultant",
+      "headline": "工信部项目与智能制造申报专家",
+      "specialties": "技术攻关,揭榜挂帅,招投标材料,预算编制",
+      "bio": "12 年产学研项目辅导经验，擅长技术路线梳理、创新性表达与形式审查。",
+      "servicePackage": "申报全流程诊断 + 2 轮材料批注",
+      "price": 6800,
+      "responseHours": 2,
+      "rating": 49,
+      "serviceCount": 128,
+      "online": true,
+      "bankRealName": "林岚"
+    },
+    {
+      "accountId": "@u:consultant2",
+      "headline": "科技政策咨询顾问（待认证）",
+      "specialties": "政策匹配,成果梳理",
+      "bio": "专注中小企业科技项目咨询。",
+      "servicePackage": "单次材料诊断",
+      "price": 1999,
+      "responseHours": 8,
+      "rating": 46,
+      "serviceCount": 12,
+      "online": false
+    }
+  ],
+  "projectRows": [
+    {
+      "code": "XM-2026-1101",
+      "title": "智能网联汽车多源感知融合关键技术攻关",
+      "type": "技术攻关",
+      "industry": "智能网联汽车",
+      "budget": "最高 480 万元",
+      "agency": "省工业和信息化厅",
+      "deadline": {
+        "days": 16,
+        "h": 18
+      },
+      "businessStatus": "可申报",
+      "manageStatus": "已上架",
+      "source": "https://example.gov.cn/projects/XM-2026-1101",
+      "summary": "面向复杂交通场景，突破车路云多源感知、实时融合与功能安全验证技术，支持联合体申报。",
+      "requirements": "形成多源感知融合原型系统；建设不少于 3 类示范场景；核心感知准确率较基线提升 15%；提交技术报告、测试报告与知识产权布局。",
+      "qualifications": "牵头单位具有独立法人资格；团队具备相关研发基础；鼓励产学研联合；需提交单位承诺书与经费预算。",
+      "reviewNote": "来源、字段与申报时限核验通过。"
+    },
+    {
+      "code": "ZB-2026-0876",
+      "title": "工业视觉检测装备及边缘计算平台采购项目",
+      "type": "招投标",
+      "industry": "智能制造",
+      "budget": "预算 260 万元",
+      "agency": "华州先进制造产业园",
+      "deadline": {
+        "days": 7,
+        "h": 12
+      },
+      "businessStatus": "可申报",
+      "manageStatus": "已上架",
+      "source": "https://example.gov.cn/tenders/ZB-2026-0876",
+      "summary": "采购高精度视觉检测装备、边缘计算节点及配套软件，用于零部件缺陷在线识别。",
+      "requirements": "提供技术偏离表、项目实施方案、设备清单、售后服务方案、报价文件与业绩证明。",
+      "qualifications": "具备相关设备供货能力；近三年无重大违法记录；具有至少 2 项同类项目业绩。",
+      "reviewNote": "参数与材料清单已完成数据质量核验。"
+    },
+    {
+      "code": "FW-2026-0321",
+      "title": "中小企业数字化转型赋能服务专项",
+      "type": "其他项目",
+      "industry": "现代服务业",
+      "budget": "单项最高 100 万元",
+      "agency": "市中小企业服务中心",
+      "deadline": {
+        "days": 26,
+        "h": 18
+      },
+      "businessStatus": "可申报",
+      "manageStatus": "已上架",
+      "source": "https://example.gov.cn/services/FW-2026-0321",
+      "summary": "遴选数字化服务商，为中小制造企业提供诊断、改造与成效评估服务。",
+      "requirements": "提交服务方案、企业案例、团队配置、报价与成效指标。",
+      "qualifications": "具有数字化服务案例与稳定团队；接受绩效考核。"
+    },
+    {
+      "code": "JB-2026-0199",
+      "title": "低空装备高可靠能源系统揭榜挂帅项目",
+      "type": "技术攻关",
+      "industry": "低空经济",
+      "budget": "榜额 800 万元",
+      "agency": "国家低空产业创新中心",
+      "deadline": {
+        "days": 12,
+        "h": 18
+      },
+      "businessStatus": "可申报",
+      "manageStatus": "已上架",
+      "source": "https://example.org.cn/jiebang/JB-2026-0199",
+      "summary": "针对低空装备长航时与高安全需求，开展新型能源系统、热管理和寿命预测研究。",
+      "requirements": "提交揭榜方案、技术路线、团队基础、里程碑与风险分析。",
+      "qualifications": "具备电池或能源系统研发积累；鼓励企业与高校联合揭榜。"
+    },
+    {
+      "code": "ZB-2026-0912",
+      "title": "高校科研仪器共享平台运维服务采购",
+      "type": "招投标",
+      "industry": "教育科研",
+      "budget": "预算 96 万元",
+      "agency": "东江大学",
+      "deadline": {
+        "days": 4,
+        "h": 10
+      },
+      "businessStatus": "可申报",
+      "manageStatus": "已上架",
+      "source": "https://example.edu.cn/tender/ZB-2026-0912",
+      "summary": "提供大型科研仪器共享平台的年度运维、数据治理与用户支持服务。",
+      "requirements": "提供运维方案、人员证明、服务 SLA、报价和类似业绩。",
+      "qualifications": "具备信息系统运维能力；项目负责人具有相关经验。"
+    },
+    {
+      "code": "KJ-2026-0520",
+      "title": "绿色制造系统集成解决方案供应商征集",
+      "type": "其他项目",
+      "industry": "绿色低碳",
+      "budget": "奖励最高 200 万元",
+      "agency": "省绿色制造协会",
+      "deadline": {
+        "days": 35,
+        "h": 18
+      },
+      "businessStatus": "可申报",
+      "manageStatus": "已上架",
+      "source": "https://example.org.cn/green/KJ-2026-0520",
+      "summary": "面向重点行业征集节能降碳、资源循环利用的系统解决方案。",
+      "requirements": "提交方案说明书、应用案例、节能减排测算与团队资质。",
+      "qualifications": "具有已落地案例和第三方成效数据。"
+    },
+    {
+      "code": "KJ-2026-0108",
+      "title": "智慧农业无人作业装备技术示范",
+      "type": "技术攻关",
+      "industry": "智慧农业",
+      "budget": "支持 150 万元",
+      "agency": "市科学技术局",
+      "deadline": {
+        "days": -3,
+        "h": 18
+      },
+      "businessStatus": "已截止",
+      "manageStatus": "已上架",
+      "source": "https://example.gov.cn/archive/KJ-2026-0108",
+      "summary": "开展设施农业无人作业装备与调度系统示范。",
+      "requirements": "提交技术方案与示范应用证明。",
+      "qualifications": "具有农业装备研发基础。"
+    },
+    {
+      "code": "SJ-2026-0618",
+      "title": "数据要素×工业制造创新应用场景征集",
+      "type": "其他项目",
+      "industry": "数据要素",
+      "budget": "择优支持",
+      "agency": "市数据资源管理局",
+      "deadline": {
+        "days": 20,
+        "h": 18
+      },
+      "businessStatus": "可申报",
+      "manageStatus": "已上架",
+      "source": "https://example.gov.cn/data/SJ-2026-0618",
+      "summary": "征集工业数据治理、流通与场景创新应用案例。",
+      "requirements": "提交场景说明、数据合规说明与成效材料。",
+      "qualifications": "申报主体须具有合法数据来源。",
+      "reviewNote": "新增项目上架后自动进入推荐计算。"
+    },
+    {
+      "code": "ZB-2026-0755",
+      "title": "工业机器人柔性工作站集成服务采购",
+      "type": "招投标",
+      "industry": "智能制造",
+      "budget": "预算 320 万元",
+      "agency": "云州装备制造有限公司",
+      "deadline": {
+        "days": 15,
+        "h": 18
+      },
+      "businessStatus": "可申报",
+      "manageStatus": "已下架",
+      "source": "https://example.com/tender/ZB-2026-0755",
+      "summary": "采购柔性工作站设计、集成和调试服务。",
+      "requirements": "提交集成方案与报价。",
+      "qualifications": "具备机器人集成业绩。",
+      "reviewNote": "来源页面字段待复核，暂时下架。"
+    },
+    {
+      "code": "KJ-2026-0716",
+      "title": "高端医疗装备智能校准技术联合攻关",
+      "type": "技术攻关",
+      "industry": "高端医疗装备",
+      "budget": "最高 360 万元",
+      "agency": "省科技创新中心",
+      "deadline": {
+        "days": 22,
+        "h": 18
+      },
+      "businessStatus": "可申报",
+      "manageStatus": "已上架",
+      "source": "https://example.org.cn/projects/KJ-2026-0716",
+      "summary": "联合高校与装备企业研究医疗装备在线校准、误差补偿和可靠性评价。",
+      "requirements": "形成校准算法、样机验证和第三方测试报告，明确联合体分工与量化指标。",
+      "qualifications": "具有医疗装备或精密测量研究基础，须提交联合申报协议。",
+      "reviewNote": "用于演示跨领域低匹配推荐。"
+    },
+    {
+      "code": "ZB-2026-0968",
+      "title": "产业园区能碳监测平台升级服务采购",
+      "type": "招投标",
+      "industry": "绿色低碳",
+      "budget": "预算 180 万元",
+      "agency": "新洲产业园运营有限公司",
+      "deadline": {
+        "days": 18,
+        "h": 18
+      },
+      "businessStatus": "可申报",
+      "manageStatus": "待核验",
+      "source": "https://example.com/tenders/ZB-2026-0968",
+      "summary": "升级园区能耗采集、碳排核算和可视化告警能力。",
+      "requirements": "提交平台架构、点位清单、实施周期与报价。",
+      "qualifications": "具有能碳平台交付案例。",
+      "reviewNote": "等待管理员完成来源与字段核验。"
+    },
+    {
+      "code": "KJ-2025-1206",
+      "title": "工业互联网标识解析创新应用示范",
+      "type": "其他项目",
+      "industry": "工业互联网",
+      "budget": "支持 120 万元",
+      "agency": "市经济信息化委员会",
+      "deadline": {
+        "days": -90,
+        "h": 18
+      },
+      "businessStatus": "已截止",
+      "manageStatus": "已归档",
+      "source": "https://example.gov.cn/archive/KJ-2025-1206",
+      "summary": "历史归档项目，用于演示项目全生命周期管理。",
+      "requirements": "提交标识解析应用案例与成效报告。",
+      "qualifications": "具有工业互联网应用基础。",
+      "reviewNote": "项目已截止并归档，仅保留历史查询。"
+    }
+  ],
+  "relations": [
+    {
+      "userId": "@u:user",
+      "projectId": "@p:1",
+      "status": "准备中",
+      "collected": true
+    },
+    {
+      "userId": "@u:user",
+      "projectId": "@p:2",
+      "status": "准备中",
+      "collected": true
+    },
+    {
+      "userId": "@u:user",
+      "projectId": "@p:3",
+      "status": "准备中",
+      "collected": false
+    },
+    {
+      "userId": "@u:user",
+      "projectId": "@p:6",
+      "status": "已提交",
+      "collected": false
+    },
+    {
+      "userId": "@u:user",
+      "projectId": "@p:8",
+      "status": "准备中",
+      "collected": true
+    },
+    {
+      "userId": "@u:user2",
+      "projectId": "@p:1",
+      "status": "已提交",
+      "collected": true
+    },
+    {
+      "userId": "@u:user2",
+      "projectId": "@p:2",
+      "status": "准备中",
+      "collected": true
+    },
+    {
+      "userId": "@u:user2",
+      "projectId": "@p:5",
+      "status": "准备中",
+      "collected": false
+    },
+    {
+      "userId": "@u:user3",
+      "projectId": "@p:6",
+      "status": "准备中",
+      "collected": true
+    }
+  ],
+  "achievementRows": [
+    {
+      "userId": "@u:user",
+      "title": "复杂工况下多源工业视觉融合检测方法",
+      "type": "知识产权",
+      "year": 2025,
+      "description": "发明专利，覆盖多相机标定、缺陷特征融合和边缘推理方法，可用于技术先进性说明。",
+      "referenceCount": 2
+    },
+    {
+      "userId": "@u:user",
+      "title": "汽车零部件智能检测产线建设项目",
+      "type": "历史项目",
+      "year": 2025,
+      "description": "省级技改项目，完成 3 条产线部署，缺陷识别效率提升 42%。",
+      "referenceCount": 3
+    },
+    {
+      "userId": "@u:user",
+      "title": "面向离散制造的数字孪生调度系统 V2.0",
+      "type": "软著",
+      "year": 2024,
+      "description": "登记软件著作权，支持生产建模、实时调度和可视化分析。",
+      "referenceCount": 1
+    },
+    {
+      "userId": "@u:user",
+      "title": "多源传感数据驱动的装备状态识别研究",
+      "type": "论文",
+      "year": 2024,
+      "description": "发表于智能制造领域核心期刊，为状态感知与数据融合提供理论基础。",
+      "referenceCount": 0
+    },
+    {
+      "userId": "@u:user",
+      "title": "省级产学研协同创新优秀团队",
+      "type": "荣誉",
+      "year": 2023,
+      "description": "团队联合申报与协同创新能力证明。",
+      "referenceCount": 0
+    },
+    {
+      "userId": "@u:user",
+      "title": "工业数据治理与流通场景创新案例",
+      "type": "案例",
+      "year": 2026,
+      "description": "形成工业主数据治理、质量规则和数据授权流通流程，可支撑数据要素场景申报。",
+      "referenceCount": 1
+    },
+    {
+      "userId": "@u:user",
+      "title": "智能工厂多源感知边缘节点工程案例",
+      "type": "案例",
+      "year": 2026,
+      "description": "完成 12 个边缘节点部署与车路协同场景预研，形成测试数据集和接口规范。",
+      "referenceCount": 0
+    },
+    {
+      "userId": "@u:user2",
+      "title": "高精度视觉检测装备交付案例",
+      "type": "案例",
+      "year": 2025,
+      "description": "两项同类设备供货与系统集成业绩，包含验收证明和售后SLA。",
+      "referenceCount": 2
+    },
+    {
+      "userId": "@u:user2",
+      "title": "边缘计算控制软件 V3.1",
+      "type": "软著",
+      "year": 2024,
+      "description": "支持工业设备接入、实时推理和远程运维。",
+      "referenceCount": 1
+    },
+    {
+      "userId": "@u:user3",
+      "title": "绿色制造政策与案例文献综述",
+      "type": "论文",
+      "year": 2025,
+      "description": "梳理绿色制造申报要求与典型案例证据结构。",
+      "referenceCount": 0
+    }
+  ],
+  "draftRows": [
+    {
+      "userId": "@u:user",
+      "projectId": "@p:1",
+      "title": "智能网联汽车多源感知融合关键技术攻关申报书",
+      "version": 5,
+      "step": 4,
+      "reviewStatus": "警告",
+      "content": "一、项目概述\n面向复杂交通环境下感知信息孤岛、异构数据时间不一致和安全验证不足等问题，本项目拟研究车路云多源感知融合关键技术，构建覆盖感知、决策与验证的原型系统。\n\n二、技术路线\n1. 建立多传感器统一时空基准与数据质量评估机制。\n2. 研究不确定性感知的跨模态特征融合算法。\n3. 构建车路云协同推理与边缘部署框架。\n4. 建设典型场景测试集，开展功能安全与预期功能安全验证。\n\n三、团队与基础\n项目团队已承担汽车零部件智能检测产线建设项目，拥有多源工业视觉融合检测发明专利与数字孪生调度软件著作权。\n\n四、考核指标\n核心感知准确率较基线提升 15%，完成 3 类示范场景，形成原型系统、测试报告与知识产权布局。\n\n五、待补材料\n【待补充：联合体协议及各单位任务分工】\n【待补充：示范场景名称与测试数据来源】",
+      "polishedContent": "二、技术路线（润色建议版）\n以“统一基准—可信融合—协同推理—闭环验证”为主线，首先建立多传感器时空对齐与数据质量评价方法；进而研究面向不确定性的跨模态融合算法；随后构建车路云协同推理框架；最终通过典型场景测试形成可量化、可复现的验证闭环。\n\n【待补充：联合体协议及各单位任务分工】\n【待补充：示范场景名称与测试数据来源】",
+      "reviewReport": "总体结论：警告\n[通过] 技术路线与项目要求对应，指标具备可量化基础。\n[通过] 已引用 2 项团队成果，来源可追溯。\n[警告] 缺少联合体协议及各单位任务分工。\n[警告] 3 类示范场景尚未明确具体名称与测试数据来源。\n[建议] 补充项目进度里程碑和经费测算依据。"
+    },
+    {
+      "userId": "@u:user",
+      "projectId": "@p:2",
+      "title": "工业视觉检测装备及边缘计算平台投标文件",
+      "version": 2,
+      "step": 3,
+      "reviewStatus": "警告",
+      "content": "一、技术响应\n拟提供高精度视觉检测装备、边缘计算节点与配套软件，支持零部件缺陷在线识别。\n\n二、实施方案\n第一阶段完成现场勘察与点位设计；第二阶段完成设备安装和模型部署；第三阶段开展试运行与验收。\n\n三、同类业绩\n引用高精度视觉检测装备交付案例和汽车零部件智能检测产线建设项目。\n\n四、偏离说明\n【待补充：逐项核对采购参数并填写偏离表】",
+      "polishedContent": "二、实施方案（润色建议版）\n项目按“现场勘察与点位设计—设备安装与模型部署—试运行与验收”三个阶段推进。各阶段均明确输入材料、责任人员、交付物和验收口径，并将设备清单、检测精度和售后响应同步映射至技术偏离表。\n\n【待补充：逐项核对采购参数并填写偏离表】",
+      "reviewReport": "总体结论：警告\n[通过] 实施阶段与交付节点清晰。\n[通过] 已引用 2 项同类项目业绩。\n[警告] 技术偏离表尚未逐项映射采购参数。\n[建议] 补充检测设备精度、售后响应时间与验收指标的一致性说明。"
+    },
+    {
+      "userId": "@u:user",
+      "projectId": "@p:3",
+      "title": "中小企业数字化转型赋能服务专项申报书",
+      "version": 3,
+      "step": 5,
+      "reviewStatus": "通过",
+      "locked": true,
+      "content": "一、服务理解\n围绕中小制造企业诊断、改造与成效评估建立全流程服务。\n\n二、服务方案\n采用“诊断—方案—实施—评估”四阶段方法，配置项目经理、工业软件顾问与数据分析师。\n\n三、服务案例\n引用智能工厂诊断与数字化调度系统案例。\n\n四、成效指标\n形成诊断报告、改造清单和可核验的成效指标。\n\n五、提交说明\n本稿已标记为线下提交，平台仅记录状态，不代替申报主体向主管单位提交。",
+      "polishedContent": "二、服务方案（润色建议版）\n以“诊断—方案—实施—评估”为服务主线，由项目经理统筹进度，工业软件顾问负责改造方案，数据分析师建立成效指标与核验口径。各阶段形成诊断报告、改造清单、实施记录和评估结果，确保服务过程可追溯、服务成效可验证。",
+      "reviewReport": "总体结论：通过\n[通过] 服务流程完整。\n[通过] 团队分工明确。\n[通过] 案例与成效指标可追溯。"
+    },
+    {
+      "userId": "@u:user",
+      "projectId": "@p:8",
+      "title": "数据要素×工业制造创新应用场景说明",
+      "version": 1,
+      "step": 3,
+      "reviewStatus": "警告",
+      "content": "一、场景概述\n面向工业数据治理、质量控制和授权流通需求，建设可追溯的数据应用场景。\n\n二、数据来源\n【待补充：数据目录、来源证明与授权范围】\n\n三、应用成效\n【待补充：效率、质量和成本指标基线】\n\n四、成果证据\n拟引用工业数据治理与流通场景创新案例。",
+      "polishedContent": "一、场景概述（润色建议版）\n面向工业数据治理、质量控制与授权流通需求，构建覆盖数据目录、质量规则、授权记录和应用成效的可追溯场景。以既有工业数据治理案例为基础，形成“来源可证明、授权可核验、过程可追踪、成效可量化”的应用闭环。\n\n【待补充：数据目录、来源证明与授权范围】\n【待补充：效率、质量和成本指标基线】",
+      "reviewReport": "总体结论：警告\n[通过] 场景方向与项目征集要求一致。\n[通过] 已关联工业数据治理成果证据。\n[警告] 数据目录、来源证明和授权范围尚未补齐。\n[警告] 应用成效缺少效率、质量与成本指标基线。\n[建议] 补充数据安全责任分工和成果公开脱敏说明。"
+    },
+    {
+      "userId": "@u:user2",
+      "projectId": "@p:1",
+      "title": "智能网联汽车项目联合申报材料",
+      "version": 2,
+      "step": 5,
+      "reviewStatus": "通过",
+      "locked": true,
+      "content": "联合申报单位任务分工、设备基础与经费说明已完成线下核对。本材料用于演示提交后只读锁定状态。",
+      "polishedContent": "联合申报单位已按照总体方案核对任务分工、设备基础、经费比例与成果归属，各参与单位的证明材料与正文引用保持一致。本稿为线下提交后的只读归档版本。",
+      "reviewReport": "总体结论：通过\n[通过] 材料完整，已记录线下提交。"
+    }
+  ],
+  "consultationRows": [
+    {
+      "requirementNo": "ZX20261101001",
+      "userId": "@u:user",
+      "projectId": "@p:1",
+      "consultantId": "@u:consultant",
+      "title": "技术路线与创新性章节深度辅导",
+      "description": "希望基于当前申报草稿，优化多源融合技术路线，梳理创新点并审查指标可达成性。",
+      "budget": 6800,
+      "status": "进行中",
+      "paymentStatus": "已支付",
+      "progress": 65,
+      "expectedAt": {
+        "days": 10,
+        "h": 18
+      }
+    },
+    {
+      "requirementNo": "ZX20261028006",
+      "userId": "@u:user",
+      "projectId": "@p:2",
+      "consultantId": "@u:consultant",
+      "title": "投标文件形式审查与偏离表检查",
+      "description": "对技术偏离表、实施方案和材料清单进行提交前检查。",
+      "budget": 4800,
+      "status": "待验收",
+      "paymentStatus": "已支付",
+      "progress": 100,
+      "deliverable": "《投标文件审查意见》与《技术偏离表修订版》已交付，请核对 3 项待确认设备参数。",
+      "expectedAt": {
+        "days": 3,
+        "h": 18
+      }
+    },
+    {
+      "requirementNo": "ZX20261103009",
+      "userId": "@u:user",
+      "projectId": "@p:3",
+      "consultantId": null,
+      "title": "数字化服务专项申报策略咨询",
+      "description": "需要梳理服务商遴选评分重点，并提供服务方案框架建议。",
+      "budget": 3000,
+      "status": "待接单",
+      "paymentStatus": "已支付",
+      "progress": 0,
+      "expectedAt": {
+        "days": 14,
+        "h": 18
+      }
+    },
+    {
+      "requirementNo": "ZX20260918003",
+      "userId": "@u:user",
+      "projectId": "@p:6",
+      "consultantId": "@u:consultant",
+      "title": "绿色制造成果材料归档辅导",
+      "description": "完成成果证明和节能减排测算材料整理。",
+      "budget": 2600,
+      "status": "已完成",
+      "paymentStatus": "已支付",
+      "progress": 100,
+      "deliverable": "成果材料清单与测算说明。",
+      "rating": 5,
+      "review": "建议具体、回复及时，材料结构清晰。",
+      "expectedAt": {
+        "days": -20,
+        "h": 18
+      }
+    },
+    {
+      "requirementNo": "ZX20261105012",
+      "userId": "@u:user",
+      "projectId": "@p:8",
+      "consultantId": "@u:consultant",
+      "title": "数据要素场景合规材料诊断",
+      "description": "希望在正式发起协作前，对数据来源证明、授权范围和场景成效指标进行一次诊断。",
+      "budget": 3600,
+      "status": "待支付",
+      "paymentStatus": "未支付",
+      "progress": 0,
+      "expectedAt": {
+        "days": 16,
+        "h": 18
+      }
+    },
+    {
+      "requirementNo": "ZX20261012002",
+      "userId": "@u:user",
+      "projectId": "@p:5",
+      "consultantId": null,
+      "title": "科研仪器运维方案咨询（已取消）",
+      "description": "因申报计划调整而取消的未支付需求，用于演示订单取消状态。",
+      "budget": 1800,
+      "status": "已取消",
+      "paymentStatus": "未支付",
+      "progress": 0,
+      "expectedAt": {
+        "days": -5,
+        "h": 18
+      }
+    },
+    {
+      "requirementNo": "ZX20261104015",
+      "userId": "@u:user2",
+      "projectId": "@p:2",
+      "consultantId": "@u:consultant",
+      "title": "边缘计算平台实施计划复核",
+      "description": "核对实施周期、人员配置、验收节点与售后SLA，确保与设备清单一致。",
+      "budget": 4200,
+      "status": "进行中",
+      "paymentStatus": "已支付",
+      "progress": 40,
+      "expectedAt": {
+        "days": 8,
+        "h": 18
+      }
+    },
+    {
+      "requirementNo": "ZX20261105018",
+      "userId": "@u:user3",
+      "projectId": "@p:4",
+      "consultantId": null,
+      "title": "低空能源系统揭榜方案联合申报诊断",
+      "description": "团队已完成能源系统研究基础梳理，希望咨询师协助核对揭榜条件、联合体分工、里程碑和风险控制，并形成可执行的辅导计划。",
+      "budget": 5200,
+      "status": "待接单",
+      "paymentStatus": "已支付",
+      "progress": 0,
+      "expectedAt": {
+        "days": 12,
+        "h": 18
+      }
+    }
+  ],
+  "workspaceRows": [
+    {
+      "id": "@c:1",
+      "rows": [
+        {
+          "senderId": "@u:user",
+          "senderName": "陈砚",
+          "content": "林老师，草稿和审查报告已放在协作区，想请您重点看技术路线是否过于宽泛。",
+          "kind": "text"
+        },
+        {
+          "senderId": "@u:consultant",
+          "senderName": "林岚",
+          "content": "已阅读。建议将“多源融合”拆成感知层、决策层和验证层，每层对应一个可验收指标。",
+          "kind": "text"
+        },
+        {
+          "senderId": "@u:user",
+          "senderName": "陈砚",
+          "content": "明白，我会补充 3 类示范场景，并把团队已有测试数据作为支撑。",
+          "kind": "text"
+        },
+        {
+          "senderId": "@u:consultant",
+          "senderName": "林岚",
+          "content": "批注已更新：创新性部分避免只罗列算法名称，建议写清与现有方法相比的增量价值。",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "@c:2",
+      "rows": [
+        {
+          "senderId": "@u:consultant",
+          "senderName": "林岚",
+          "content": "已完成第一轮形式审查，发现 3 项设备参数需要贵方最终确认。",
+          "kind": "text"
+        },
+        {
+          "senderId": "@u:user",
+          "senderName": "陈砚",
+          "content": "收到，我们会在验收前核对设备清单和检测精度口径。",
+          "kind": "text"
+        },
+        {
+          "senderId": "@u:consultant",
+          "senderName": "林岚",
+          "content": "审查意见和修订版偏离表已交付，3 项设备参数需要贵方最终确认。",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "@c:3",
+      "rows": [
+        {
+          "senderId": "@u:user",
+          "senderName": "陈砚",
+          "content": "已确认服务商遴选评分重点，希望先完善服务方案框架和团队分工。",
+          "kind": "text"
+        },
+        {
+          "senderId": "@u:consultant",
+          "senderName": "林岚",
+          "content": "建议按诊断、方案、实施、评估四阶段组织，并为每阶段配置交付物和量化成效指标。",
+          "kind": "text"
+        },
+        {
+          "senderId": "@u:user",
+          "senderName": "陈砚",
+          "content": "收到，我会将现有数字化调度案例与四阶段服务流程逐项对应。",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "@c:4",
+      "rows": [
+        {
+          "senderId": "@u:consultant",
+          "senderName": "林岚",
+          "content": "成果材料清单与测算说明已交付，请按清单归档证明附件。",
+          "kind": "file"
+        },
+        {
+          "senderId": "@u:user",
+          "senderName": "陈砚",
+          "content": "材料已验收，感谢老师对测算口径的详细说明。",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "@c:7",
+      "rows": [
+        {
+          "senderId": "@u:consultant",
+          "senderName": "林岚",
+          "content": "我已承接本次咨询，先核对实施计划与设备清单的一致性。",
+          "kind": "system"
+        },
+        {
+          "senderId": "@u:user2",
+          "senderName": "许清禾",
+          "content": "请将售后响应时间和备件保障也纳入验收节点。",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "conversationRows": [
+    {
+      "title": "智能网联项目联合申报群",
+      "type": "group",
+      "createdBy": "@u:user",
+      "projectId": "@p:1",
+      "memberIds": [
+        "@u:user",
+        "@u:consultant",
+        "@u:user3"
+      ],
+      "announcement": "每周五 17:00 前同步章节进展；文件仅用于本项目申报。",
+      "source": "项目协作群"
+    },
+    {
+      "title": "林岚 · 项目咨询",
+      "type": "single",
+      "createdBy": "@u:user",
+      "projectId": "@p:1",
+      "memberIds": [
+        "@u:user",
+        "@u:consultant"
+      ],
+      "announcement": "",
+      "source": "来自智能问答转人工：多源感知项目申报条件"
+    },
+    {
+      "title": "工业视觉投标协同群",
+      "type": "group",
+      "createdBy": "@u:user",
+      "projectId": "@p:2",
+      "memberIds": [
+        "@u:user",
+        "@u:user2",
+        "@u:consultant"
+      ],
+      "announcement": "技术参数以最终设备清单为准，报价文件不在群内传输。",
+      "source": "项目协作群"
+    },
+    {
+      "title": "咨询师政策研讨小组",
+      "type": "group",
+      "createdBy": "@u:consultant",
+      "projectId": "@p:8",
+      "memberIds": [
+        "@u:consultant",
+        "@u:user",
+        "@u:user3"
+      ],
+      "announcement": "只讨论公开政策与申报经验，不交换敏感材料。",
+      "source": "咨询师工作台"
+    }
+  ],
+  "chatRows": [
+    {
+      "conversationId": "@g:1",
+      "senderId": "@u:user3",
+      "senderName": "唐屿",
+      "content": "我已整理联合体协议模板，今天下班前上传。"
+    },
+    {
+      "conversationId": "@g:1",
+      "senderId": "@u:consultant",
+      "senderName": "林岚",
+      "content": "请同步核对各家任务分工与经费比例，避免和正文不一致。"
+    },
+    {
+      "conversationId": "@g:1",
+      "senderId": "@u:user",
+      "senderName": "陈砚",
+      "content": "技术路线已按感知、决策和验证三层更新，请大家查看。"
+    },
+    {
+      "conversationId": "@g:2",
+      "senderId": "@u:user",
+      "senderName": "陈砚",
+      "content": "智能体建议我们组成产学研联合体，想确认牵头单位需要注意什么？"
+    },
+    {
+      "conversationId": "@g:2",
+      "senderId": "@u:consultant",
+      "senderName": "林岚",
+      "content": "重点核对牵头单位研发基础、配套经费和协议中的任务边界。我可以结合草稿继续看。"
+    },
+    {
+      "conversationId": "@g:3",
+      "senderId": "@u:user2",
+      "senderName": "许清禾",
+      "content": "设备清单已更新到 V3，新增了边缘节点备件数量。"
+    },
+    {
+      "conversationId": "@g:3",
+      "senderId": "@u:user",
+      "senderName": "陈砚",
+      "content": "我会据此同步技术偏离表和实施计划。"
+    },
+    {
+      "conversationId": "@g:3",
+      "senderId": "@u:consultant",
+      "senderName": "林岚",
+      "content": "请保留每项参数对应的证明页码，便于交付前复核。"
+    },
+    {
+      "conversationId": "@g:4",
+      "senderId": "@u:consultant",
+      "senderName": "林岚",
+      "content": "数据要素项目需先确认合法数据来源，再讨论应用成效。"
+    },
+    {
+      "conversationId": "@g:4",
+      "senderId": "@u:user3",
+      "senderName": "唐屿",
+      "content": "我已整理授权范围与成果公开边界的核对清单。"
+    }
+  ],
+  "taskRows": [
+    {
+      "userId": "@u:user",
+      "projectId": "@p:2",
+      "title": "工业视觉项目将于 7 天后截止，请确认申报计划",
+      "type": "截止提醒",
+      "priority": "高",
+      "link": "/user/assist/@p:2"
+    },
+    {
+      "userId": "@u:user",
+      "projectId": "@p:1",
+      "title": "查看林岚老师对技术路线章节的批注",
+      "type": "咨询回复",
+      "priority": "高",
+      "link": "/user/workspace/@c:1"
+    },
+    {
+      "userId": "@u:user",
+      "projectId": "@p:2",
+      "title": "咨询交付物待验收",
+      "type": "订单验收",
+      "priority": "高",
+      "link": "/user/consult"
+    },
+    {
+      "userId": "@u:user",
+      "projectId": "@p:1",
+      "title": "文稿审查发现 2 项材料缺口",
+      "type": "审查结果",
+      "priority": "中",
+      "link": "/user/assist/@p:1"
+    },
+    {
+      "userId": "@u:user",
+      "projectId": "@p:8",
+      "title": "补充数据授权证明后重新生成申报材料",
+      "type": "材料完善",
+      "priority": "中",
+      "link": "/user/assist/@p:8"
+    },
+    {
+      "userId": "@u:user",
+      "title": "补充资质证书可进一步提升画像匹配精度",
+      "type": "画像完善",
+      "priority": "低",
+      "link": "/user/profile"
+    },
+    {
+      "userId": "@u:user",
+      "projectId": "@p:3",
+      "title": "数字化转型专项已记录线下提交",
+      "type": "申报进度",
+      "priority": "低",
+      "status": "completed",
+      "link": "/user/assist/@p:3"
+    },
+    {
+      "userId": "@u:user",
+      "projectId": "@p:6",
+      "title": "绿色制造咨询订单已完成验收",
+      "type": "订单验收",
+      "priority": "低",
+      "status": "completed",
+      "link": "/user/consult"
+    },
+    {
+      "userId": "@u:consultant",
+      "projectId": "@p:3",
+      "title": "新的已支付咨询需求等待承接",
+      "type": "咨询线索",
+      "priority": "高",
+      "link": "/consultant/console"
+    },
+    {
+      "userId": "@u:consultant",
+      "projectId": "@p:4",
+      "title": "低空能源揭榜方案已支付，等待诊断接单",
+      "type": "咨询线索",
+      "priority": "高",
+      "link": "/consultant/console"
+    },
+    {
+      "userId": "@u:consultant",
+      "projectId": "@p:1",
+      "title": "今天 17:00 前回复技术路线批注",
+      "type": "协作跟进",
+      "priority": "高",
+      "link": "/consultant/workspace/@c:1"
+    },
+    {
+      "userId": "@u:consultant",
+      "projectId": "@p:2",
+      "title": "等待用户确认 3 项设备参数",
+      "type": "交付验收",
+      "priority": "中",
+      "link": "/consultant/workspace/@c:2"
+    },
+    {
+      "userId": "@u:consultant",
+      "projectId": "@p:2",
+      "title": "复核许清禾的实施计划与售后SLA",
+      "type": "材料辅导",
+      "priority": "中",
+      "link": "/consultant/workspace/@c:7"
+    },
+    {
+      "userId": "@u:admin",
+      "projectId": "@p:11",
+      "title": "核验能碳监测平台项目来源与字段",
+      "type": "项目核验",
+      "priority": "高",
+      "link": "/admin/projects"
+    },
+    {
+      "userId": "@u:admin",
+      "title": "审核咨询师提交的工业视觉知识条目",
+      "type": "知识审核",
+      "priority": "中",
+      "link": "/admin/agent-config"
+    }
+  ],
+  "notificationRows": [
+    {
+      "userId": "@u:user",
+      "title": "林岚老师回复了技术路线批注",
+      "content": "建议将“多源融合”拆解为感知层、决策层和验证层，并补充量化指标。",
+      "type": "咨询消息",
+      "link": "/user/workspace/@c:1"
+    },
+    {
+      "userId": "@u:user",
+      "title": "项目申报截止提醒",
+      "content": "工业视觉检测装备及边缘计算平台采购项目将于 7 天后截止。",
+      "type": "截止提醒",
+      "link": "/user/assist/@p:2"
+    },
+    {
+      "userId": "@u:user",
+      "title": "文稿审查完成",
+      "content": "当前版本总体审查为“警告”，请补充联合体协议与测试场景证明。",
+      "type": "审查结果",
+      "link": "/user/assist/@p:1"
+    },
+    {
+      "userId": "@u:user",
+      "title": "新增高匹配项目",
+      "content": "数据要素×工业制造创新应用场景与您的工业数据治理成果相匹配。",
+      "type": "项目推荐",
+      "link": "/user/recommendations"
+    },
+    {
+      "userId": "@u:user",
+      "title": "咨询成果待验收",
+      "content": "《投标文件审查意见》与《技术偏离表修订版》已交付。",
+      "type": "咨询消息",
+      "link": "/user/consult"
+    },
+    {
+      "userId": "@u:user",
+      "title": "平台合规提示",
+      "content": "平台仅提供申报辅助，不代为提交，不提供招标方站内沟通入口。",
+      "type": "系统公告",
+      "required": true
+    },
+    {
+      "userId": "@u:user",
+      "title": "画像与推荐已同步",
+      "content": "新增工业数据治理成果后，相关项目推荐分和推荐理由已重新计算。",
+      "type": "项目推荐",
+      "link": "/user/recommendations",
+      "isRead": true
+    },
+    {
+      "userId": "@u:user",
+      "title": "历史订单已完成",
+      "content": "绿色制造成果材料归档辅导已完成，感谢您的 5 星评价。",
+      "type": "咨询消息",
+      "link": "/user/consult",
+      "isRead": true
+    },
+    {
+      "userId": "@u:consultant",
+      "title": "待验收订单提醒",
+      "content": "工业视觉项目交付物已提交，等待用户验收。",
+      "type": "咨询消息",
+      "link": "/consultant/console"
+    },
+    {
+      "userId": "@u:consultant",
+      "title": "新的项目咨询线索",
+      "content": "数字化服务专项申报策略咨询已完成演示支付，酬金 3000 元。",
+      "type": "咨询消息",
+      "link": "/consultant/console"
+    },
+    {
+      "userId": "@u:consultant",
+      "title": "低空能源揭榜咨询待接单",
+      "content": "低空能源系统揭榜方案联合申报诊断已完成演示支付，酬金 5200 元。",
+      "type": "咨询消息",
+      "link": "/consultant/console"
+    },
+    {
+      "userId": "@u:consultant",
+      "title": "知识入库审核通过",
+      "content": "《联合体申报材料分工建议》已进入智能问答引用知识库。",
+      "type": "系统公告",
+      "link": "/consultant/agent"
+    },
+    {
+      "userId": "@u:consultant",
+      "title": "订单已验收完成",
+      "content": "绿色制造成果材料归档辅导获得 5 星评价。",
+      "type": "咨询消息",
+      "link": "/consultant/home",
+      "isRead": true
+    },
+    {
+      "userId": "@u:admin",
+      "title": "新项目等待数据质量核验",
+      "content": "产业园区能碳监测平台升级服务采购已进入待核验队列。",
+      "type": "系统公告",
+      "link": "/admin/projects"
+    },
+    {
+      "userId": "@u:admin",
+      "title": "推荐规则已生效",
+      "content": "画像、成果、行为和项目类型权重已同步到用户推荐结果。",
+      "type": "系统公告",
+      "link": "/admin/recommend-rules"
+    }
+  ],
+  "policyRows": [
+    {
+      "title": "关于组织开展 2026 年智能制造技术攻关项目申报的通知",
+      "category": "申报通知",
+      "summary": "明确项目组织方式、支持方向、申报条件和材料报送时间。",
+      "content": "各地市围绕智能制造重点方向组织项目推荐，申报单位应确保材料真实、完整，并在规定时间内完成线下报送。",
+      "status": "已发布",
+      "aiInterpretation": "重点关注：联合申报、量化指标、场景证明。",
+      "publishedAt": {
+        "days": -1,
+        "h": 18
+      }
+    },
+    {
+      "title": "科技计划项目申报材料形式审查要点",
+      "category": "法规解读",
+      "summary": "从主体资格、签章、预算、附件和一致性五个维度梳理常见退回原因。",
+      "content": "形式审查不替代专业判断。申报主体应逐项核对材料清单，确保正文、预算表与附件中的数据一致。",
+      "status": "已发布",
+      "aiInterpretation": "建议在提交前执行一次交叉一致性检查。",
+      "publishedAt": {
+        "days": -3,
+        "h": 18
+      }
+    },
+    {
+      "title": "中小企业数字化转型服务资源池征集指南",
+      "category": "政策资讯",
+      "summary": "面向数字化服务商征集诊断、改造和成效评估服务能力。",
+      "content": "入选服务商需接受过程管理与绩效评价，服务案例须真实可核验。",
+      "status": "已发布",
+      "publishedAt": {
+        "days": -5,
+        "h": 18
+      }
+    },
+    {
+      "title": "平台发布说明：协作工作空间与审查任务联动",
+      "category": "平台公告",
+      "summary": "咨询师批注、交付和用户待办现已实现跨端同步。",
+      "content": "本次更新完善项目协作空间、消息通知与审计追踪能力。",
+      "status": "已发布",
+      "publishedAt": {
+        "days": -2,
+        "h": 18
+      }
+    },
+    {
+      "title": "数据要素应用场景合规说明",
+      "category": "法规解读",
+      "summary": "梳理数据来源、授权范围与成果公开边界。",
+      "content": "申报主体应建立数据目录，说明合法来源、授权范围、使用目的和安全责任，公开展示成果时需进行必要脱敏。",
+      "status": "已发布",
+      "aiInterpretation": "先证明数据来源合法，再说明应用成效；附件中的敏感信息应按权限展示。",
+      "publishedAt": {
+        "days": -1,
+        "h": 15
+      }
+    },
+    {
+      "title": "工业视觉项目常见材料退回原因分析",
+      "category": "法规解读",
+      "summary": "汇总技术参数偏离、同类业绩证明和售后SLA中的高频问题。",
+      "content": "草稿：技术偏离表应逐项对应采购参数，同类业绩需提供可核验证明，售后响应时间应与实施能力一致。",
+      "status": "草稿"
+    },
+    {
+      "title": "2025 年绿色制造供应商征集历史公告",
+      "category": "政策资讯",
+      "summary": "历史公告已下架，仅用于管理端生命周期演示。",
+      "content": "该公告对应的征集工作已结束。",
+      "status": "已下架",
+      "publishedAt": {
+        "days": -60,
+        "h": 18
+      }
+    },
+    {
+      "title": "联合申报协议签署与经费分工提示",
+      "category": "申报通知",
+      "summary": "提示联合体任务、经费、知识产权和签章要求保持一致。",
+      "content": "联合申报协议应明确各单位任务、经费分配、成果归属与签章主体，正文引用信息须与协议一致。",
+      "status": "已发布",
+      "aiInterpretation": "协议中的单位名称、任务和经费是审查时的一致性重点。",
+      "publishedAt": {
+        "days": -4,
+        "h": 18
+      }
+    }
+  ],
+  "agentRows": [
+    {
+      "userId": "@u:user",
+      "title": "多源感知项目申报条件",
+      "mode": "咨询师",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我们团队有工业视觉专利和智能产线案例，适合申报多源感知项目吗？",
+          "citations": ""
+        },
+        {
+          "role": "assistant",
+          "content": "具有较高匹配度。现有工业视觉专利可支撑多源特征融合研究，智能产线案例可证明工程化能力。建议进一步补充：①车路云或交通场景数据基础；②联合体成员与任务分工；③核心感知准确率提升 15% 的测试口径。以上为 AI 建议，最终申报条件以项目来源文件为准。",
+          "citations": [
+            {
+              "title": "XM-2026-1101 项目要求",
+              "source": "项目库 · 已核验来源"
+            },
+            {
+              "title": "复杂工况下多源工业视觉融合检测方法",
+              "source": "个人成果库 · 已授权"
+            }
+          ],
+          "feedback": "favorite"
+        },
+        {
+          "role": "user",
+          "content": "技术路线应该拆成几层？",
+          "citations": ""
+        },
+        {
+          "role": "assistant",
+          "content": "可按“感知层—决策层—验证层”组织：感知层说明时空对齐和数据质量，决策层说明跨模态融合与协同推理，验证层说明场景、测试集和量化指标。三层应分别对应成果证据与验收口径。",
+          "citations": [
+            {
+              "title": "联合体申报材料分工建议",
+              "source": "平台知识库 · 已入库"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "userId": "@u:user",
+      "title": "工业视觉投标材料核对",
+      "mode": "实战",
+      "messages": [
+        {
+          "role": "user",
+          "content": "技术偏离表和实施计划最容易出现哪些不一致？",
+          "citations": ""
+        },
+        {
+          "role": "assistant",
+          "content": "重点检查设备型号与数量、检测精度、交付周期、人员配置和售后响应五类信息。偏离表中的每项响应应能映射到实施计划与证明材料，不宜笼统填写“完全响应”。",
+          "citations": [
+            {
+              "title": "ZB-2026-0876 项目要求",
+              "source": "项目库 · 已上架"
+            },
+            {
+              "title": "工业视觉项目偏离表编制经验",
+              "source": "平台知识库 · 已入库"
+            }
+          ],
+          "feedback": "up"
+        }
+      ]
+    },
+    {
+      "userId": "@u:user",
+      "title": "数据要素场景合规咨询",
+      "mode": "快速",
+      "messages": [
+        {
+          "role": "user",
+          "content": "数据要素场景申报需要先准备哪些证明？",
+          "citations": ""
+        },
+        {
+          "role": "assistant",
+          "content": "建议先准备数据目录、来源证明、授权范围说明和安全责任分工，再补充应用流程与成效基线。若上下文不足，不应推断数据已经获得授权。",
+          "citations": [
+            {
+              "title": "数据要素应用场景合规说明",
+              "source": "政策库 · 已发布"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "userId": "@u:consultant",
+      "title": "技术攻关项目辅导知识整理",
+      "mode": "咨询师",
+      "messages": [
+        {
+          "role": "user",
+          "content": "如何把形式审查经验整理成可入库知识？",
+          "citations": ""
+        },
+        {
+          "role": "assistant",
+          "content": "建议按“检查对象—核对方法—常见缺口—证据来源”组织，避免写入具体用户敏感信息。提交后需经管理员审核入库，才会进入后续回答上下文。",
+          "citations": [
+            {
+              "title": "科技计划项目申报材料形式审查要点",
+              "source": "政策库 · 已发布"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "knowledgeRows": [
+    {
+      "title": "技术攻关项目形式审查清单",
+      "content": "主体资格、签章、预算一致性、附件完整性、指标可量化。",
+      "source": "平台运营知识库",
+      "status": "已入库",
+      "createdBy": "@u:admin"
+    },
+    {
+      "title": "联合体申报材料分工建议",
+      "content": "牵头单位负责总体方案与协议，参与单位提供任务证明与配套条件。",
+      "source": "咨询师林岚贡献",
+      "status": "已入库",
+      "createdBy": "@u:consultant"
+    },
+    {
+      "title": "工业视觉项目偏离表编制经验",
+      "content": "逐条对应采购参数，保留证明材料页码，不笼统填写完全响应。",
+      "source": "咨询师林岚贡献",
+      "status": "已入库",
+      "createdBy": "@u:consultant"
+    },
+    {
+      "title": "数据要素场景授权证据清单",
+      "content": "数据目录、来源合同、授权范围、处理目的和安全责任应形成可核验证据链。",
+      "source": "平台运营知识库",
+      "status": "已入库",
+      "createdBy": "@u:admin"
+    },
+    {
+      "title": "揭榜挂帅项目里程碑写法",
+      "content": "按研究、样机、测试和示范四个阶段设置时间、成果与验收指标，待管理员审核。",
+      "source": "咨询师林岚贡献",
+      "status": "待审核",
+      "createdBy": "@u:consultant"
+    },
+    {
+      "title": "未经核验的申报成功承诺示例",
+      "content": "该条目用于演示驳回状态，不进入智能问答知识上下文。",
+      "source": "质量监测示例",
+      "status": "已驳回",
+      "createdBy": "@u:admin"
+    }
+  ],
+  "configRows": [
+    {
+      "key": "recommendRules",
+      "value": {
+        "profileWeight": 40,
+        "achievementWeight": 30,
+        "behaviorWeight": 20,
+        "typeWeight": 10,
+        "threshold": 50,
+        "version": "v2.4",
+        "decayDays": 30,
+        "reasonTemplate": "综合专业领域、成果证据和项目偏好生成"
+      }
+    },
+    {
+      "key": "agentConfig",
+      "value": {
+        "modelLabel": "平台默认模型",
+        "temperature": 0.3,
+        "reviewStrictness": "严格",
+        "knowledgeVersion": "KB-2026.11",
+        "modes": [
+          "快速",
+          "咨询师",
+          "实战"
+        ],
+        "attachmentParsing": true
+      }
+    },
+    {
+      "key": "systemConfig",
+      "value": {
+        "attachmentMaxMb": 20,
+        "allowedTypes": [
+          "PDF",
+          "DOC",
+          "DOCX",
+          "JPG",
+          "PNG"
+        ],
+        "notice": "平台仅辅助准备材料，不代为提交。",
+        "maintenanceWindow": "每周日 02:00—03:00",
+        "budgetUnit": "万元"
+      }
+    },
+    {
+      "key": "monitorRules",
+      "value": [
+        {
+          "name": "来源可达性",
+          "enabled": true
+        },
+        {
+          "name": "必填字段完整性",
+          "enabled": true
+        },
+        {
+          "name": "重复项目识别",
+          "enabled": true
+        },
+        {
+          "name": "敏感词扫描",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "key": "dashboardTrend",
+      "value": [
+        {
+          "day": "10/30",
+          "users": 24,
+          "projects": 8,
+          "consults": 7
+        },
+        {
+          "day": "10/31",
+          "users": 21,
+          "projects": 5,
+          "consults": 6
+        },
+        {
+          "day": "11/01",
+          "users": 32,
+          "projects": 9,
+          "consults": 9
+        },
+        {
+          "day": "11/02",
+          "users": 36,
+          "projects": 12,
+          "consults": 8
+        },
+        {
+          "day": "11/03",
+          "users": 42,
+          "projects": 10,
+          "consults": 12
+        },
+        {
+          "day": "11/04",
+          "users": 48,
+          "projects": 14,
+          "consults": 15
+        },
+        {
+          "day": "11/05",
+          "users": 54,
+          "projects": 16,
+          "consults": 18
+        }
+      ]
+    }
+  ],
+  "logRows": [
+    {
+      "traceId": "DEMO-TRC-PROJECT-001",
+      "actorId": "@u:admin",
+      "actorName": "周衡",
+      "action": "项目核验并上架",
+      "resource": "project:@p:8",
+      "beforeValue": {
+        "manageStatus": "待核验"
+      },
+      "afterValue": {
+        "manageStatus": "已上架"
+      },
+      "source": "admin"
+    },
+    {
+      "traceId": "DEMO-TRC-RECOMMEND-002",
+      "actorId": null,
+      "actorName": "系统",
+      "action": "重算项目推荐",
+      "resource": "recommendation:@u:user:@p:8",
+      "beforeValue": {
+        "score": 52
+      },
+      "afterValue": {
+        "score": 57,
+        "reason": "新增成果证据"
+      },
+      "source": "event"
+    },
+    {
+      "traceId": "DEMO-TRC-DRAFT-003",
+      "actorId": "@u:user",
+      "actorName": "陈砚",
+      "action": "智能生成申报初稿",
+      "resource": "project:@p:1",
+      "afterValue": {
+        "version": 5,
+        "pendingMarkers": 2
+      },
+      "source": "agent"
+    },
+    {
+      "traceId": "DEMO-TRC-REVIEW-004",
+      "actorId": "@u:user",
+      "actorName": "陈砚",
+      "action": "完成申报文稿审查",
+      "resource": "project:@p:1",
+      "afterValue": {
+        "reviewStatus": "警告",
+        "risks": 2
+      },
+      "source": "agent"
+    },
+    {
+      "traceId": "DEMO-TRC-ACCEPT-005",
+      "actorId": "@u:consultant",
+      "actorName": "林岚",
+      "action": "承接咨询需求",
+      "resource": "consultation:@c:1",
+      "beforeValue": {
+        "status": "待接单"
+      },
+      "afterValue": {
+        "status": "进行中",
+        "progress": 10
+      },
+      "source": "consultant"
+    },
+    {
+      "traceId": "DEMO-TRC-DELIVER-006",
+      "actorId": "@u:consultant",
+      "actorName": "林岚",
+      "action": "提交咨询交付物",
+      "resource": "consultation:@c:2",
+      "beforeValue": {
+        "status": "进行中"
+      },
+      "afterValue": {
+        "status": "待验收"
+      },
+      "source": "consultant"
+    },
+    {
+      "traceId": "DEMO-TRC-COMPLETE-007",
+      "actorId": "@u:user",
+      "actorName": "陈砚",
+      "action": "验收并评价咨询订单",
+      "resource": "consultation:@c:4",
+      "afterValue": {
+        "status": "已完成",
+        "rating": 5
+      },
+      "source": "user"
+    },
+    {
+      "traceId": "DEMO-TRC-POLICY-008",
+      "actorId": "@u:admin",
+      "actorName": "周衡",
+      "action": "发布政策公告",
+      "resource": "policy:data-compliance",
+      "afterValue": {
+        "status": "已发布",
+        "notifyUsers": true
+      },
+      "source": "admin"
+    },
+    {
+      "traceId": "DEMO-TRC-CONFIG-009",
+      "actorId": "@u:admin",
+      "actorName": "周衡",
+      "action": "更新推荐规则",
+      "resource": "config:recommendRules",
+      "afterValue": {
+        "profileWeight": 40,
+        "achievementWeight": 30,
+        "behaviorWeight": 20,
+        "typeWeight": 10
+      },
+      "source": "admin"
+    },
+    {
+      "traceId": "DEMO-TRC-MONITOR-010",
+      "actorId": "@u:admin",
+      "actorName": "周衡",
+      "action": "执行数据质量扫描",
+      "resource": "projects",
+      "afterValue": {
+        "scanned": 12,
+        "issueCount": 2
+      },
+      "source": "admin"
+    },
+    {
+      "traceId": "DEMO-TRC-EXPORT-011",
+      "actorId": "@u:user",
+      "actorName": "陈砚",
+      "action": "导出申报材料包（含水印与二次确认）",
+      "resource": "project:@p:3",
+      "afterValue": {
+        "watermark": "user",
+        "attachments": 1
+      },
+      "source": "user"
+    },
+    {
+      "traceId": "DEMO-TRC-SECURITY-012",
+      "actorId": "@u:user2",
+      "actorName": "许清禾",
+      "action": "附件越权访问被拦截",
+      "resource": "file:restricted",
+      "afterValue": {
+        "status": 403,
+        "message": "附件仅参与者可见"
+      },
+      "source": "security"
+    }
+  ],
+  "attachmentRows": [
+    {
+      "ownerId": "@u:user",
+      "projectId": "@p:1",
+      "name": "申报证据索引.pdf",
+      "title": "Application Evidence Index",
+      "lines": [
+        "Project: XM-2026-1101",
+        "Evidence: Industrial vision patent",
+        "Evidence: Digital twin software copyright",
+        "Status: Demo attachment"
+      ]
+    },
+    {
+      "ownerId": "@u:consultant",
+      "projectId": "@p:2",
+      "consultationId": "@c:2",
+      "name": "技术偏离表修订版.pdf",
+      "title": "Technical Deviation Table Revision",
+      "lines": [
+        "Project: ZB-2026-0876",
+        "Three parameters require owner confirmation",
+        "Delivery status: Pending acceptance"
+      ]
+    },
+    {
+      "ownerId": "@u:user",
+      "projectId": "@p:1",
+      "consultationId": "@c:1",
+      "name": "技术路线讨论纪要.pdf",
+      "title": "Technical Route Meeting Notes",
+      "lines": [
+        "Perception layer",
+        "Decision layer",
+        "Validation layer",
+        "Participants: user and consultant"
+      ]
+    },
+    {
+      "ownerId": "@u:consultant",
+      "projectId": "@p:2",
+      "consultationId": "@c:7",
+      "name": "实施计划复核清单.pdf",
+      "title": "Implementation Plan Review Checklist",
+      "lines": [
+        "Milestones and staffing reviewed",
+        "After-sales SLA added to acceptance",
+        "Status: Coaching in progress"
+      ]
+    },
+    {
+      "ownerId": "@u:consultant",
+      "projectId": "@p:6",
+      "consultationId": "@c:4",
+      "name": "绿色制造成果归档清单.pdf",
+      "title": "Green Manufacturing Evidence Archive",
+      "lines": [
+        "Achievement evidence index",
+        "Energy-saving calculation notes",
+        "Status: Accepted and completed"
+      ]
+    },
+    {
+      "ownerId": "@u:consultant",
+      "projectId": "@p:3",
+      "consultationId": "@c:3",
+      "name": "数字化服务方案框架.pdf",
+      "title": "Digital Service Proposal Framework",
+      "lines": [
+        "Diagnosis and service design",
+        "Implementation and evaluation",
+        "Deliverables and measurable outcomes"
+      ]
+    }
+  ],
+  "eventRows": [
+    [
+      "demo-event-project-published",
+      "EVT_PROJECT_PUBLISHED",
+      {
+        "projectId": "@p:8",
+        "code": "SJ-2026-0618"
+      }
+    ],
+    [
+      "demo-event-recommend-recalculated",
+      "EVT_RECOMMEND_RECALCULATED",
+      {
+        "userId": "@u:user",
+        "projectId": "@p:8",
+        "trigger": "achievement"
+      }
+    ],
+    [
+      "demo-event-profile-updated",
+      "EVT_PROFILE_UPDATED",
+      {
+        "userId": "@u:user",
+        "changedFields": [
+          "skills",
+          "qualifications"
+        ]
+      }
+    ],
+    [
+      "demo-event-draft-generated",
+      "EVT_DRAFT_GENERATED",
+      {
+        "projectId": "@p:1",
+        "version": 5
+      }
+    ],
+    [
+      "demo-event-draft-reviewed",
+      "EVT_DRAFT_REVIEWED",
+      {
+        "projectId": "@p:1",
+        "result": "警告"
+      }
+    ],
+    [
+      "demo-event-consult-requested",
+      "EVT_CONSULT_REQUESTED",
+      {
+        "consultationId": "@c:3",
+        "projectId": "@p:3"
+      }
+    ],
+    [
+      "demo-event-consult-paid",
+      "EVT_CONSULT_PAID",
+      {
+        "consultationId": "@c:3",
+        "channel": "DEMO_PAY"
+      }
+    ],
+    [
+      "demo-event-consult-requested-018",
+      "EVT_CONSULT_REQUESTED",
+      {
+        "consultationId": "@c:8",
+        "projectId": "@p:4"
+      }
+    ],
+    [
+      "demo-event-consult-paid-018",
+      "EVT_CONSULT_PAID",
+      {
+        "consultationId": "@c:8",
+        "channel": "DEMO_PAY"
+      }
+    ],
+    [
+      "demo-event-consult-accepted",
+      "EVT_CONSULT_ACCEPTED",
+      {
+        "consultationId": "@c:1",
+        "consultantId": "@u:consultant"
+      }
+    ],
+    [
+      "demo-event-consult-delivered",
+      "EVT_CONSULT_DELIVERED",
+      {
+        "consultationId": "@c:2",
+        "projectId": "@p:2"
+      }
+    ],
+    [
+      "demo-event-consult-completed",
+      "EVT_CONSULT_COMPLETED",
+      {
+        "consultationId": "@c:4",
+        "rating": 5
+      }
+    ],
+    [
+      "demo-event-policy-published",
+      "EVT_POLICY_PUBLISHED",
+      {
+        "title": "数据要素应用场景合规说明"
+      }
+    ],
+    [
+      "demo-event-knowledge-approved",
+      "EVT_KNOWLEDGE_APPROVED",
+      {
+        "title": "工业视觉项目偏离表编制经验"
+      }
+    ]
+  ]
+}
