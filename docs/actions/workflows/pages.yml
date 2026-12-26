@@ -1,0 +1,67 @@
+name: Deploy GitHub Pages demo
+
+# 仅 main 分支（稳定版本）更新时发布在线演示；其他分支不会上线。
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'app/frontend/**'
+      - 'scripts/capture-demo-fixtures.mjs'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: app/frontend/package-lock.json
+
+      - name: Install frontend dependencies
+        working-directory: app/frontend
+        run: npm ci
+
+      - name: Build static demo
+        working-directory: app/frontend
+        env:
+          # GitHub Pages 项目站点地址为 https://<用户>.github.io/<仓库名>/
+          VITE_BASE: /enterpri-park/
+          # 启用只读接口快照模式（见 app/frontend/src/demo/）
+          VITE_DEMO_MODE: 'true'
+        run: npm run build
+
+      - name: Add SPA fallback and Jekyll opt-out
+        working-directory: app/frontend/dist
+        run: |
+          cp index.html 404.html
+          touch .nojekyll
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: app/frontend/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

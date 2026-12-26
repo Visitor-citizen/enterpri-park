@@ -41,7 +41,7 @@ def sample_pdf(title, lines):
 def seed(db: Session):
     if db.get(m.Config, "seed.enterprise.v1"):
         return
-    fixture = json.loads(Path(__file__).with_name("demo.json").read_text())
+    fixture = json.loads(Path(__file__).with_name("demo.json").read_text(encoding="utf-8"))
     refs = {}
     password = os.environ["DEMO_PASSWORD"]
     for account in fixture["accountRows"] + [

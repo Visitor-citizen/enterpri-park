@@ -4,6 +4,7 @@ app/backend/.env
 app/backend/.venv/
 app/frontend/node_modules/
 app/frontend/dist/
+app/frontend/dist-demo/
 
 # Python 缓存
 __pycache__/
