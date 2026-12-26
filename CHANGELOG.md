@@ -12,9 +12,11 @@
   登录页可直接点选演示账号（任意密码），写操作统一提示只读。
 - **分支管理规范**：[分支管理规范.md](分支管理规范.md)，约定 `main` / `develop` / `feature/*` / `release/*` /
   `hotfix/*` 的流转、提交信息、版本标签与 Pages 发布规则；`main` 受保护（PR 合入、禁止强推/删除）。
-- **自动化工作流**：
-  - `.github/workflows/pages.yml`：`main` 更新后构建静态演示并发布 GitHub Pages；
-  - `.github/workflows/ci.yml`：`develop` 推送与 PR 时运行后端 pytest 与前端构建。
+- **在线演示发布与可选 CI**：
+  - 演示产物发布在 `gh-pages` 分支（GitHub Pages 源为该分支根目录），可用
+    `scripts\publish-pages-demo.ps1 -Push` 重新构建并更新；
+  - `docs\actions\` 提供可选的 CI（后端 pytest + 前端构建）与 Pages 自动部署工作流模板；当前令牌没有
+    Workflows 权限，启用方式见 `docs\actions\README.md`。
 - **前端工程适配**：Vite `base` 支持 `VITE_BASE`（GitHub Pages 为 `/enterpri-park/`），Vue Router 使用
   `import.meta.env.BASE_URL`，保证子路径部署与 SPA 深链接正常。
 

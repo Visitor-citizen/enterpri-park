@@ -9,7 +9,7 @@
 
 - `app\backend`、`app\frontend`：平台源码（FastAPI + Vue 3 / Vite），以及 `app\服务器部署手册.md`、`app\业务说明.md`；
 - `scripts\`、`config\`：把《服务器部署手册》§1–§7 落到 Windows 的部署与运维脚本（含验收、数据库切换、登录自启与看门狗）；
-- `.github\workflows\`：持续集成（pytest + 前端构建）与 GitHub Pages 在线演示自动部署；
+- `docs\actions\`：可选的 GitHub Actions 工作流模板（持续集成 pytest + 前端构建、Pages 自动部署）与启用说明；
 - `README.md`、`本机部署手册.md`、`验收报告.md`、`分支管理规范.md`、`CHANGELOG.md`、`screenshots\`：部署说明、实测记录、验收结果与版本记录。
 
 **不纳入仓库的内容**（由部署脚本在本机重新生成，避免泄露凭据和提交大文件）：`runtime\`（PostgreSQL 数据目录、日志、
@@ -41,7 +41,9 @@ GitHub Pages 只能托管静态文件，无法运行 FastAPI 后端，因此在�
 - **写操作、注册、短信验证码、附件下载在演示环境不可用**，写操作会给出只读提示；
 - 完整功能（真实登录会话、数据库写入、事件流转）请按[本机部署手册.md](本机部署手册.md)在本机部署，或按 `app\服务器部署手册.md` 上线服务器。
 
-演示由 `.github\workflows\pages.yml` 在 `main` 分支更新后自动构建发布（`VITE_DEMO_MODE=true`、`VITE_BASE=/enterpri-park/`）；
+演示从只存放构建产物的 `gh-pages` 分支发布（GitHub Pages 的 Source 设置为该分支根目录），由 `main` 版本以
+`VITE_DEMO_MODE=true`、`VITE_BASE=/enterpri-park/` 构建；发布命令见[分支管理规范.md](分支管理规范.md)第 8 节
+（`powershell -ExecutionPolicy Bypass -File scripts\publish-pages-demo.ps1 -Push`）。
 本机部署与服务器部署默认不启用演示模式，前端仍请求真实 `/api/`。
 
 ![在线演示登录页](screenshots/demo-login.png)
@@ -99,7 +101,7 @@ GitHub Pages 只能托管静态文件，无法运行 FastAPI 后端，因此在�
 ├─ 分支管理规范.md             ← 分支模型、提交规范、版本标签与发布流程
 ├─ CHANGELOG.md               ← 版本更新记录
 ├─ 启动网站.cmd / 停止网站.cmd / 查看状态.cmd
-├─ .github\workflows\         ← ci.yml（pytest + 前端构建）、pages.yml（在线演示自动部署）
+├─ docs\actions\             ← 可选的 Actions 工作流模板（ci.yml / pages.yml）与启用说明
 ├─ app\                       ← 源码副本（仅新增 local_runtime 与本机部署相关的少量适配）
 │  ├─ backend\                ← FastAPI：.venv、.env、app\、local_runtime\、tests\
 │  ├─ frontend\               ← Vue 3 + Vite：node_modules、dist\
@@ -120,6 +122,7 @@ GitHub Pages 只能托管静态文件，无法运行 FastAPI 后端，因此在�
 │  ├─ 14-setup-autostart.ps1 / 15-watchdog*.ps1 / 16-remove-autostart.ps1
 │  ├─ deploy-all.ps1          ← 一键按 1→7 顺序部署
 │  ├─ capture-demo-fixtures.mjs ← 从本机真实接口重新采集在线演示快照
+│  ├─ publish-pages-demo.ps1  ← 构建并更新 gh-pages 演示站点（在线演示发布）
 │  ├─ gen_cert.py             ← 本机自签名证书
 │  └─ lib\common.ps1          ← 目录、端口、进程托管、盘符映射等公共函数
 ├─ runtime\                   ← 运行期数据（不纳入源码）
@@ -216,15 +219,17 @@ Get-Content runtime\logs\watchdog.log -Tail 20
 
 | 分支 | 用途 |
 | --- | --- |
-| `main` | 稳定分支，受保护（PR 合入、禁止强推/删除）；每个版本打 `vX.Y.Z` 标签，GitHub Pages 演示只跟随它自动发布 |
+| `main` | 稳定分支，受保护（PR 合入、禁止强推/删除）；每个版本打 `vX.Y.Z` 标签；在线演示由它的构建产物发布到 `gh-pages` |
 | `develop` | 集成分支，日常开发汇合处 |
+| `gh-pages` | 只存放 GitHub Pages 演示的静态构建产物（由 `main` 构建，不参与源码开发） |
 | `feature/<主题>` | 功能分支，从 `develop` 切出，完成后 PR 合入 `develop` 并删除 |
 | `release/<版本>` | 发布准备（只修 bug、改版本号、更新 CHANGELOG），合入 `main` 并打标签 |
 | `hotfix/<版本>` | 紧急修复，从 `main` 切出，同时合回 `main` 与 `develop` |
 
 - 提交信息采用简化 Conventional Commits：`feat: …`、`fix: …`、`docs: …`、`ci: …` 等；
 - 当前版本记录见 [CHANGELOG.md](CHANGELOG.md)，现有标签：`v1.0.0`、`v1.1.0`；
-- 推送到 `develop` 或发起面向 `main`/`develop` 的 PR 时，`.github\workflows\ci.yml` 会运行后端 pytest 与前端构建。
+- 在线演示发布：发布 `main` 后运行 `scripts\publish-pages-demo.ps1 -Push` 更新 `gh-pages`；
+- 可选的 CI（后端 pytest + 前端构建）模板在 `docs\actions\`，按其中说明启用后会随 `develop` 推送和 PR 自动运行。
 
 ## 回到服务器部署
 
