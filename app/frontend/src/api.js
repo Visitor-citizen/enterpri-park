@@ -1,4 +1,11 @@
+import { DEMO } from './demo/config.js';
+
 export async function api(path, options = {}) {
+  // GitHub Pages 静态演示：不请求后端，改由内置快照响应（见 src/demo/mock.js）
+  if (DEMO) {
+    const { mockApi } = await import('./demo/mock.js');
+    return mockApi(path, options);
+  }
   const headers = new Headers(options.headers);
   let body = options.body;
   if (

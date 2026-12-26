@@ -75,7 +75,12 @@ const routes = [
   })),
   { path: '/:pathMatch(.*)*', component: Portal, meta: { notFound: true, title: '页面不存在' } },
 ];
-const router = createRouter({ history: createWebHistory(), routes, scrollBehavior: () => ({ top: 0 }) });
+const router = createRouter({
+  // 使用构建时的 base（GitHub Pages 部署在 /enterpri-park/ 下，本机部署为 /）
+  history: createWebHistory(import.meta.env.BASE_URL),
+  routes,
+  scrollBehavior: () => ({ top: 0 }),
+});
 router.beforeEach(async (to) => {
   if (!actor.value || to.meta.roles || to.meta.redirectHome) {
     try {

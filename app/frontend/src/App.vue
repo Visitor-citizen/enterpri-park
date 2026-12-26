@@ -4,6 +4,7 @@ import { useRoute, useRouter } from 'vue-router';
 import { BookOpen, Menu, LogOut } from '@lucide/vue';
 import { actor, homeFor, navFor, portalLinks } from './router';
 import { post, roleNames } from './tools';
+import { DEMO } from './demo/config.js';
 import './theme.css';
 const route = useRoute(),
   router = useRouter(),
@@ -28,6 +29,9 @@ async function logout() {
 }
 </script>
 <template>
+  <div v-if="DEMO" class="demo-banner">
+    GitHub Pages 静态演示 · 只读样例数据 · 写操作与注册已禁用
+  </div>
   <header class="top">
     <div class="topinner">
       <RouterLink to="/portal" class="brand">
