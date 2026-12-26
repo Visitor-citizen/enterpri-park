@@ -4,6 +4,7 @@ import { useRoute, useRouter } from 'vue-router';
 import { actor, homeFor } from './router';
 import { api } from './api';
 import { post, usePage } from './tools';
+import { DEMO, demoAccounts } from './demo/config.js';
 import Status from './Status.vue';
 const route = useRoute(),
   router = useRouter(),
@@ -54,12 +55,34 @@ function code() {
     false,
   );
 }
+function demoLogin(account) {
+  f.username = account.username;
+  f.password = 'demo';
+  submit();
+}
 </script>
 <template>
   <main class="authcard">
     <small>校企服务平台</small>
     <h1>{{ register ? '注册工作台账号' : '登录校企工作台' }}</h1>
     <Status :busy="busy" :error="error" :notice="notice" />
+    <div v-if="DEMO && !register" class="pane">
+      <p class="muted">
+        在线演示账号（任意密码可登录；数据为只读快照，写操作不会保存）
+      </p>
+      <div class="actions">
+        <button
+          v-for="account in demoAccounts"
+          :key="account.username"
+          type="button"
+          class="secondary"
+          :disabled="busy"
+          @click="demoLogin(account)"
+        >
+          {{ account.label }} · {{ account.username }}
+        </button>
+      </div>
+    </div>
     <div v-if="options.code && !register" class="actions">
       <button class="secondary" @click="mode = 'password'">密码登录</button>
       <button class="secondary" @click="mode = 'code'">验证码登录</button>

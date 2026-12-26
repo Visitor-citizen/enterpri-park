@@ -25,3 +25,12 @@ a {
   outline: 2px solid #2563eb;
   outline-offset: 3px;
 }
+/* 仅 GitHub Pages 静态演示构建会渲染的提示条 */
+.demo-banner {
+  padding: 6px 12px;
+  background: #13315c;
+  color: #fff;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+}
