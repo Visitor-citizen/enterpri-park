@@ -9,7 +9,7 @@
 
 - `app\backend`、`app\frontend`：平台源码（FastAPI + Vue 3 / Vite），以及 `app\服务器部署手册.md`、`app\业务说明.md`；
 - `scripts\`、`config\`：把《服务器部署手册》§1–§7 落到 Windows 的部署与运维脚本（含验收、数据库切换、登录自启与看门狗）；
-- `docs\actions\`：可选的 GitHub Actions 工作流模板（持续集成 pytest + 前端构建、Pages 自动部署）与启用说明；
+- `.github\workflows\`：GitHub Actions 工作流——持续集成（pytest + 前端构建）与在线演示自动发布（main → gh-pages）；
 - `README.md`、`本机部署手册.md`、`验收报告.md`、`分支管理规范.md`、`CHANGELOG.md`、`screenshots\`：部署说明、实测记录、验收结果与版本记录。
 
 **不纳入仓库的内容**（由部署脚本在本机重新生成，避免泄露凭据和提交大文件）：`runtime\`（PostgreSQL 数据目录、日志、
@@ -41,9 +41,10 @@ GitHub Pages 只能托管静态文件，无法运行 FastAPI 后端，因此在�
 - **写操作、注册、短信验证码、附件下载在演示环境不可用**，写操作会给出只读提示；
 - 完整功能（真实登录会话、数据库写入、事件流转）请按[本机部署手册.md](本机部署手册.md)在本机部署，或按 `app\服务器部署手册.md` 上线服务器。
 
-演示从只存放构建产物的 `gh-pages` 分支发布（GitHub Pages 的 Source 设置为该分支根目录），由 `main` 版本以
-`VITE_DEMO_MODE=true`、`VITE_BASE=/enterpri-park/` 构建；发布命令见[分支管理规范.md](分支管理规范.md)第 8 节
-（`powershell -ExecutionPolicy Bypass -File scripts\publish-pages-demo.ps1 -Push`）。
+演示由 GitHub Actions 工作流 `.github\workflows\pages.yml` 自动发布：每次 `main`（稳定版本）更新后，以
+`VITE_DEMO_MODE=true`、`VITE_BASE=/enterpri-park/` 构建静态演示并把产物更新到 `gh-pages` 分支
+（GitHub Pages 的 Source 设置为该分支根目录）；也可在 Actions 页面手动运行，或本地执行
+`powershell -ExecutionPolicy Bypass -File scripts\publish-pages-demo.ps1 -Push`。详见[分支管理规范.md](分支管理规范.md)第 8 节。
 本机部署与服务器部署默认不启用演示模式，前端仍请求真实 `/api/`。
 
 ![在线演示登录页](screenshots/demo-login.png)
@@ -101,7 +102,7 @@ GitHub Pages 只能托管静态文件，无法运行 FastAPI 后端，因此在�
 ├─ 分支管理规范.md             ← 分支模型、提交规范、版本标签与发布流程
 ├─ CHANGELOG.md               ← 版本更新记录
 ├─ 启动网站.cmd / 停止网站.cmd / 查看状态.cmd
-├─ docs\actions\             ← 可选的 Actions 工作流模板（ci.yml / pages.yml）与启用说明
+├─ .github\workflows\        ← ci.yml（pytest + 前端构建）、pages.yml（main 更新后自动发布在线演示）
 ├─ app\                       ← 源码副本（仅新增 local_runtime 与本机部署相关的少量适配）
 │  ├─ backend\                ← FastAPI：.venv、.env、app\、local_runtime\、tests\
 │  ├─ frontend\               ← Vue 3 + Vite：node_modules、dist\
@@ -227,9 +228,9 @@ Get-Content runtime\logs\watchdog.log -Tail 20
 | `hotfix/<版本>` | 紧急修复，从 `main` 切出，同时合回 `main` 与 `develop` |
 
 - 提交信息采用简化 Conventional Commits：`feat: …`、`fix: …`、`docs: …`、`ci: …` 等；
-- 当前版本记录见 [CHANGELOG.md](CHANGELOG.md)，现有标签：`v1.0.0`、`v1.1.0`；
-- 在线演示发布：发布 `main` 后运行 `scripts\publish-pages-demo.ps1 -Push` 更新 `gh-pages`；
-- 可选的 CI（后端 pytest + 前端构建）模板在 `docs\actions\`，按其中说明启用后会随 `develop` 推送和 PR 自动运行。
+- 当前版本记录见 [CHANGELOG.md](CHANGELOG.md)，现有标签：`v1.0.0`、`v1.1.0`、`v1.2.0`；
+- 在线演示：`main` 更新后由 `pages.yml` 自动构建并更新 `gh-pages`，也可用 `scripts\publish-pages-demo.ps1 -Push` 手动发布；
+- CI：`.github\workflows\ci.yml` 在 `develop` 推送与面向 `main`/`develop` 的 PR 时运行后端 pytest 与前端构建。
 
 ## 回到服务器部署
 
