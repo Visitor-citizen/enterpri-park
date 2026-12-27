@@ -2,6 +2,22 @@
 
 本项目版本号采用语义化版本（`vMAJOR.MINOR.PATCH`），分支与发布流程见 [分支管理规范.md](分支管理规范.md)。
 
+## [v1.2.0] - 2026-12-27
+
+### 新增
+
+- **启用 GitHub Actions**：访问令牌补齐 Workflows 权限后，工作流正式入库：
+  - `.github/workflows/ci.yml`：`develop` 推送与面向 `main`/`develop` 的 PR 运行后端 pytest（11 项）、
+    `pip check` 与前端构建（数据库模式 + GitHub Pages 演示模式）；
+  - `.github/workflows/pages.yml`：每次 `main` 更新（或手动触发）以静态演示模式构建前端，并把
+    `index.html`、`404.html`、`.nojekyll`、`assets\` 强制推送到 `gh-pages` 分支，由 GitHub Pages 自动发布。
+
+### 调整
+
+- 在线演示继续从 `gh-pages` 分支发布，改为由 `pages.yml` 自动更新；`scripts\publish-pages-demo.ps1 -Push`
+  保留为手动发布/兜底方式；
+- 移除临时目录 `docs\actions\`（模板内容已进入 `.github\workflows\`），相关说明见 `分支管理规范.md` 第 8 节。
+
 ## [v1.1.0] - 2026-12-26
 
 ### 新增
@@ -15,8 +31,8 @@
 - **在线演示发布与可选 CI**：
   - 演示产物发布在 `gh-pages` 分支（GitHub Pages 源为该分支根目录），可用
     `scripts\publish-pages-demo.ps1 -Push` 重新构建并更新；
-  - `docs\actions\` 提供可选的 CI（后端 pytest + 前端构建）与 Pages 自动部署工作流模板；当前令牌没有
-    Workflows 权限，启用方式见 `docs\actions\README.md`。
+  - 当时因令牌没有 Workflows 权限，CI 与 Pages 自动部署工作流模板暂放在 `docs\actions\`；
+    v1.2.0 已正式启用工作流并移除该临时目录。
 - **前端工程适配**：Vite `base` 支持 `VITE_BASE`（GitHub Pages 为 `/enterpri-park/`），Vue Router 使用
   `import.meta.env.BASE_URL`，保证子路径部署与 SPA 深链接正常。
 
