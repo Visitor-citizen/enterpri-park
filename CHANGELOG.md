@@ -2,6 +2,18 @@
 
 本项目版本号采用语义化版本（`vMAJOR.MINOR.PATCH`），分支与发布流程见 [分支管理规范.md](分支管理规范.md)。
 
+## [v1.3.0] - 2026-12-27
+
+### 调整
+
+- **GitHub Pages 发布方式切换为 GitHub Actions 部署**（令牌补齐 Pages 权限后）：
+  - 仓库 Pages 的构建类型已切换为 GitHub Actions；`.github/workflows/pages.yml` 改用
+    `actions/configure-pages` + `actions/upload-pages-artifact` + `actions/deploy-pages`，
+    构建静态演示后直接部署，不再推送 `gh-pages` 分支；
+  - 移除 `gh-pages` 分支与手动发布脚本 `scripts\publish-pages-demo.ps1`（v1.2.0 的旧发布方式停止使用）；
+    `.github/workflows/ci.yml` 保持不变。
+- 文档同步更新：`README.md` 与 `分支管理规范.md` 第 8 节改为 Actions 部署说明。
+
 ## [v1.2.0] - 2026-12-27
 
 ### 新增
@@ -15,7 +27,7 @@
 ### 调整
 
 - 在线演示继续从 `gh-pages` 分支发布，改为由 `pages.yml` 自动更新；`scripts\publish-pages-demo.ps1 -Push`
-  保留为手动发布/兜底方式；
+  保留为手动发布/兜底方式（v1.3.0 起改用 GitHub Actions 部署后，该脚本与 `gh-pages` 分支已移除）；
 - 移除临时目录 `docs\actions\`（模板内容已进入 `.github\workflows\`），相关说明见 `分支管理规范.md` 第 8 节。
 
 ## [v1.1.0] - 2026-12-26
