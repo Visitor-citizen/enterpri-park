@@ -1,26 +1,22 @@
 name: Deploy GitHub Pages demo
 
 # 仅 main 分支（稳定版本）更新时发布在线演示；其他分支不会上线。
+# 本工作流以静态演示模式构建前端，并把构建产物更新到 gh-pages 分支；
+# GitHub Pages 的 Source 设置为“从 gh-pages 分支根目录发布”，因此推送后会自动重新发布。
 on:
   push:
     branches: [main]
-    paths:
-      - 'app/frontend/**'
-      - 'scripts/capture-demo-fixtures.mjs'
-      - '.github/workflows/pages.yml'
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
   group: pages
   cancel-in-progress: true
 
 jobs:
-  build:
+  publish:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -50,18 +46,19 @@ jobs:
           cp index.html 404.html
           touch .nojekyll
 
-      - uses: actions/configure-pages@v5
-
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: app/frontend/dist
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Publish to gh-pages branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          work="$(mktemp -d)"
+          cp -R app/frontend/dist/. "$work/"
+          cd "$work"
+          git init -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "deploy: 更新 GitHub Pages 演示（${GITHUB_SHA::7}）"
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          auth="$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)"
+          git -c credential.helper= -c "http.extraheader=AUTHORIZATION: basic ${auth}" push --force origin gh-pages
